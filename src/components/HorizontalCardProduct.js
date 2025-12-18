@@ -24,7 +24,7 @@ const HorizontalCardCandle = ({ heading }) => {
     scrollElement.current.scrollLeft -= 320;
   };
   const goToDetail = (id) => {
-    navigate(`/product/${id}`);
+    navigate(`/product/candle/${id}`);
   };
   return (
     <div className="container mx-auto px-4 my-5 relative">
